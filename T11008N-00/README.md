@@ -4,7 +4,7 @@ Hoyle Casino (USA)
 
 **Game ID:**
 
-T11008N 00
+T11008N-00
 
 **Game format:**
 
