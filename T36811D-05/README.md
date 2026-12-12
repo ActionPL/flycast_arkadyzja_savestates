@@ -4,7 +4,7 @@ Who Wants to Be a Millionaire (Europe)
 
 **Game ID:**
 
-T36811D 05
+T36811D-05
 
 **Game format:**
 

@@ -4,7 +4,7 @@ European Super League (Europe) (En,Fr,De,Es,It,Pt)
 
 **Game ID:**
 
-T7015D  50
+T7015D-50
 
 **Game format:**
 

@@ -4,7 +4,7 @@ Armada (USA)
 
 **Game ID:**
 
-T40301N 00
+T40301N-00
 
 **Game format:**
 

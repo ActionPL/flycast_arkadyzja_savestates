@@ -4,7 +4,7 @@ Wild Metal (USA) (En,Fr,De,Es,It,Pt)
 
 **Game ID:**
 
-T42101N 00
+T42101N-00
 
 **Game format:**
 
